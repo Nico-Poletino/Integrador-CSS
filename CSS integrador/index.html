@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiTienda - Productos Deportivos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="site-header">
+
+        <a href="#top" class="site-header__logo" aria-label="Inicio">
+            <span class="site-header__mark" aria-hidden="true">M</span>
+            <span>MiTienda</span>
+        </a>
+
+        <nav class="site-header__nav">
+            <ul class="site-header__nav-list">
+                <li><a href="#novedades">Novedades</a></li>
+                <li><a href="#ofertas">Ofertas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="container">
+
+            <h2>1) Sistema de Botones</h2>
+
+            <div class="btn-group mb-6">
+                <button class="btn btn--primary">Primario</button>
+                <button class="btn btn--secondary">Secundario</button>
+                <button class="btn btn--outline">Outline</button>
+                <button class="btn btn--danger">Peligro</button>
+                <button class="btn btn--icon">
+                    <i class="fas fa-search"></i> Con Icono
+                </button>
+                <button class="btn btn--primary" disabled>Deshabilitado</button>
+            </div>
+
+        </section>
+
+        <section class="container">
+
+            <h2>2) Tarjeta de Producto</h2>
+
+            <article class="product-card product-card--featured">
+
+                <div class="product-card__media">
+                    <span class="product-card__badge">Nuevo</span>
+                    <img src="/Productos/ZapatillasMilesMorales.jpg" alt="Zapatillas Miles Morales" class="product-card__image">
+                </div>
+
+                <div class="product-card__info">
+
+                    <h3 class="product-card__title">Zapatillas Miles Morales</h3>
+
+                    <p class="product-card__description">
+                        Inspiradas en la película "Spider-Man: Across the Spider-Verse", 
+                        estas zapatillas combinan el clásico diseño de las Air Jordan 1 con detalles temáticos del Hombre Araña. 
+                        Ideales para coleccionistas y fans del universo Marvel.
+                    </p>
+
+                    <div class="product-card__price">
+                        <span class="product-card__current-price">$ 24.999</span>
+                        <span class="product-card__old-price">$ 29.999</span>
+                    </div>
+
+                    <div class="product-card__actions">
+                        <button class="btn btn--primary">Comprar ahora</button>
+                        <button class="btn btn--outline">Añadir</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="novedades" class="container panel">
+
+            <h2>Novedades</h2>
+
+            <p class="code-note">Descubre nuestros productos más recientes.</p>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+
+                    <div class="product-card__media">
+                        <span class="product-card__badge">Nuevo</span>
+                        <img src="/Productos/ZapatillasUltra.jpg" alt="Zapatillas deportivas" class="product-card__image">
+                    </div>
+
+                    <div class="product-card__info">
+
+                        <h3 class="product-card__title">Zapatillas Deportivas</h3>
+
+                        <p class="product-card__description">
+                            Diseñadas para el trail running, estas zapatillas ofrecen máxima tracción y amortiguación.
+                        </p>
+
+                        <div class="product-card__price">
+                            <span class="product-card__current-price">$ 32.999</span>
+                        </div>
+
+                        <div class="product-card__actions">
+                            <button class="btn btn--primary">Comprar ahora</button>
+                            <button class="btn btn--outline">Añadir</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+
+                    <div class="product-card__media">
+                        <span class="product-card__badge">Nuevo</span>
+                        <img src="/Productos/CamperaDeportiva.jpg" alt="Campera deportiva" class="product-card__image">
+                    </div>
+
+                    <div class="product-card__info">
+
+                        <h3 class="product-card__title">Campera Deportiva</h3>
+
+                        <p class="product-card__description">
+                            Campera deportiva con diseño bicromático y tejido resistente al agua.
+                        </p>
+
+                        <div class="product-card__price">
+                            <span class="product-card__current-price">$ 18.999</span>
+                        </div>
+
+                        <div class="product-card__actions">
+                            <button class="btn btn--primary">Comprar ahora</button>
+                            <button class="btn btn--outline">Añadir</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+
+                    <div class="product-card__media">
+                        <span class="product-card__badge">Nuevo</span>
+                        <img src="/Productos/BotellaTermica.jpg" alt="Botella térmica" class="product-card__image">
+                    </div>
+
+                    <div class="product-card__info">
+
+                        <h3 class="product-card__title">Botella Térmica</h3>
+
+                        <p class="product-card__description">
+                            Botella térmica de 750ml con diseño ergonómico y tapa con mosquetón.
+                        </p>
+
+                        <div class="product-card__price">
+                            <span class="product-card__current-price">$ 5.999</span>
+                        </div>
+
+                        <div class="product-card__actions">
+                            <button class="btn btn--primary">Comprar ahora</button>
+                            <button class="btn btn--outline">Añadir</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="ofertas" class="container panel">
+
+            <h2>Ofertas</h2>
+            <p class="code-note">Aprovecha estos descuentos por tiempo limitado.</p>
+
+            <div class="product-grid">
+                <article class="product-card">
+
+                    <div class="product-card__media">
+                        <span class="product-card__badge">Oferta</span>
+                        <img src="/Productos/RemeraRunning.jpg" alt="Remera running" class="product-card__image">
+                    </div>
+
+                    <div class="product-card__info">
+
+                        <h3 class="product-card__title">Remera Running</h3>
+
+                        <p class="product-card__description">
+                            Remera de entrenamiento con tecnología de secado rápido.
+                        </p>
+
+                        <div class="product-card__price">
+                            <span class="product-card__current-price">$ 7.999</span>
+                            <span class="product-card__old-price">$ 12.999</span>
+                        </div>
+
+                        <div class="product-card__actions">
+                            <button class="btn btn--primary">Comprar ahora</button>
+                            <button class="btn btn--outline">Añadir</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+
+                    <div class="product-card__media">
+                        <span class="product-card__badge">Oferta</span>
+                        <img src="/Productos/ShortVerano.jpg" alt="Short Verano" class="product-card__image">
+                    </div>
+
+                    <div class="product-card__info">
+
+                        <h3 class="product-card__title">Short Verano</h3>
+
+                        <p class="product-card__description">
+                            Short con bolsillos laterales y tejido elástico.
+                        </p>
+
+                        <div class="product-card__price">
+                            <span class="product-card__current-price">$ 6.499</span>
+                            <span class="product-card__old-price">$ 9.999</span>
+                        </div>
+
+                        <div class="product-card__actions">
+                            <button class="btn btn--primary">Comprar ahora</button>
+                            <button class="btn btn--outline">Añadir</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+
+                    <div class="product-card__media">
+                        <span class="product-card__badge">Oferta</span>
+                        <img src="/Productos/MediasDeportivas.jpg" alt="Medias deportivas" class="product-card__image">
+                    </div>
+
+                    <div class="product-card__info">
+
+                        <h3 class="product-card__title">Medias de Deportivas </h3>
+
+                        <p class="product-card__description">
+                            Medias de compresión para mejorar la circulación y reducir la fatiga muscular.
+                        </p>
+
+                        <div class="product-card__price">
+                            <span class="product-card__current-price">$ 3.499</span>
+                            <span class="product-card__old-price">$ 5.999</span>
+                        </div>
+
+                        <div class="product-card__actions">
+                            <button class="btn btn--primary">Comprar ahora</button>
+                            <button class="btn btn--outline">Añadir</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+       <section id="contacto" class="container panel">
+
+            <h2>Contacto</h2>
+            <p class="code-note">¿Tenés alguna duda? Dejanos tu mensaje.</p><br>
+
+            <form class="contact-form">
+
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Ingrese su email" required class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escriba su mensaje" required class="form-control"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
